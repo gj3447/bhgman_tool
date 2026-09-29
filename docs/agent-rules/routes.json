@@ -1,0 +1,120 @@
+{
+  "schema": "cd-instructions/v1",
+  "owner": "bhgman_tool",
+  "source_provenance": {
+    "original_path": "AGENTS.md",
+    "original_sha256": "ba351e12482b249f0cc51042cb8cb7706b8f9d7d4afb4cd158465ddef5860b6c",
+    "original_commit": "1363385084c5c24d06f910d0dcb9bb993ff77ba3",
+    "markdown_link_rebases": [],
+    "deliberate_changes": []
+  },
+  "nodes": [
+    {
+      "id": "owner:1",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "agentsmd---bhgman_tool-codex-project-instructions/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:2",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "project-identity/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:3",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "layer-boundary/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:4",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "commander-runtime/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:5",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "development-rules/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:6",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "common-commands/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:7",
+      "type": "Source",
+      "path": "docs/agent-rules/OWNER.md",
+      "section": "codex-integration/@intro",
+      "content_role": "owner-instruction"
+    },
+    {
+      "id": "owner:usage",
+      "type": "Source",
+      "path": "README.md",
+      "section": "@body"
+    }
+  ],
+  "edges": [
+    {
+      "from": "task:base",
+      "type": "REQUIRES",
+      "to": "owner:1"
+    },
+    {
+      "from": "task:base",
+      "type": "REQUIRES",
+      "to": "owner:2"
+    },
+    {
+      "from": "task:code",
+      "type": "REQUIRES",
+      "to": "owner:3"
+    },
+    {
+      "from": "task:cli",
+      "type": "REQUIRES",
+      "to": "owner:4"
+    },
+    {
+      "from": "task:code",
+      "type": "REQUIRES",
+      "to": "owner:4"
+    },
+    {
+      "from": "task:edit",
+      "type": "REQUIRES",
+      "to": "owner:5"
+    },
+    {
+      "from": "task:cli",
+      "type": "REQUIRES",
+      "to": "owner:6"
+    },
+    {
+      "from": "task:test",
+      "type": "REQUIRES",
+      "to": "owner:6"
+    },
+    {
+      "from": "task:instructions",
+      "type": "REQUIRES",
+      "to": "owner:7"
+    },
+    {
+      "from": "task:cli",
+      "type": "REQUIRES",
+      "to": "owner:usage"
+    }
+  ]
+}
